@@ -1,0 +1,38 @@
+C:\Users\VinayKN\PycharmProjects\de-portfolio\.venv\Scripts\python.exe C:\Users\VinayKN\PycharmProjects\de-portfolio\library_manager\main.py
+===== LIBRARY MANAGEMENT SYSTEM =====
+
+--- Borrowing Items ---
+Alice borrowed: Python 101
+Alice borrowed: Tech Monthly
+Alice's borrowed items: ['Python 101', 'Tech Monthly']
+
+--- Already Borrowed Test ---
+Could not borrow: Python 101 is already borrowed
+
+--- Borrowing Limit Test ---
+Could not borrow: Alice has reached the borrowing limit
+
+--- Invalid Return Test ---
+Could not return: Bob has not borrowed Python 101
+
+--- Successful Return ---
+Alice returned: Python 101
+Late fee: Rs 6
+Alice's borrowed items: ['Tech Monthly']
+Book available: True
+
+--- Polymorphism: Late Fees ---
+Book: Python 101 by A. Rao (ID 1) -> Late fee for 3 days: Rs 6
+Magazine: Tech Monthly, (ID 2) Issue number 45 -> Late fee for 3 days: Rs 3
+DVD: Python Tutorial, 120 minutes (ID 3) -> Late fee for 3 days: Rs 15
+
+--- Encapsulation Test ---
+Cannot access private attribute: 'Book' object has no attribute '__available'
+Availability using method: True
+
+--- Class Attribute ---
+Total items created: 3
+
+===== DEMO COMPLETED =====
+
+Process finished with exit code 0
